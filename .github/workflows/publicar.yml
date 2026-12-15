@@ -1,0 +1,55 @@
+# Publica as versões do DIEsh: quando chega na pasta versoes/ um par diesh-vX.Y.tar.gz + diesh-vX.Y.json,
+# confere (sha256 do manifesto, estrutura da versão e que só tem programa) e cria a release diesh-vX.Y com os dois
+# arquivos. O DIEsh instalado nos computadores acha a release e se atualiza sem reinstalar.
+# Manifesto com "teste": true vira pré-lançamento (só para quem marcou "versões de teste").
+# O instalador completo (.exe) passa do limite de arquivo do Git: quando precisar, anexe à release pela página.
+name: Publicar versões do DIEsh
+on:
+  push:
+    branches: [main]
+    paths: ['versoes/**']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: publicar
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Conferir e publicar
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+          for man in versoes/diesh-v*.json; do
+            V=$(node -p "String(require('./$man').versao)")
+            TAG="diesh-v$V"
+            ARQ="versoes/diesh-v$V.tar.gz"
+            [ "$man" = "versoes/diesh-v$V.json" ] || { echo "::error::$man: o nome não bate com a versão $V"; exit 1; }
+            if gh release view "$TAG" --json assets -q '.assets[].name' 2>/dev/null | grep -qx "diesh-v$V.tar.gz"; then
+              echo "$TAG já publicada"; continue
+            fi
+            [ -f "$ARQ" ] || { echo "::error::Falta $ARQ"; exit 1; }
+            SHA=$(sha256sum "$ARQ" | cut -d' ' -f1)
+            node -e 'const m=require(process.argv[1]); if (m.sha256!==process.argv[2] || m.arquivo!==process.argv[3] || m.tamanho!==Number(process.argv[4])) { console.error("manifesto não confere com o pacote"); process.exit(1); }' "./$man" "$SHA" "diesh-v$V.tar.gz" "$(stat -c %s "$ARQ")"
+            T=$(mktemp -d)
+            tar -xzf "$ARQ" -C "$T"
+            node .github/conferir.mjs "$T"
+            node -e 'const v=require(process.argv[1]); const m=require(process.argv[2]); if (String(v.versao)!==String(m.versao)) { console.error("versao.json do pacote é de outra versão"); process.exit(1); }' "$T/versao.json" "./$man"
+            rm -rf "$T"
+            NOTAS=$(node -e 'const m=require(process.argv[1]); console.log((m.notas||[]).map((n)=>"- "+n).join("\n") || "DIEsh " + m.versao)' "./$man")
+            PRE=$(node -p "require('./$man').teste ? '--prerelease' : ''")
+            if gh release view "$TAG" >/dev/null 2>&1; then
+              gh release upload "$TAG" "$ARQ" "$man" --clobber
+            else
+              gh release create "$TAG" "$ARQ" "$man" --target "$GITHUB_SHA" --title "DIEsh $V" --notes "$NOTAS" $PRE
+            fi
+            echo "publicada $TAG"
+          done
