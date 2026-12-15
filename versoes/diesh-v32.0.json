@@ -1,0 +1,21 @@
+{
+  "app": "DIEsh",
+  "versao": "32.0",
+  "shellMin": "32.0.0",
+  "data": "2026-12-15T15:57:47.682Z",
+  "commit": "e517ed4",
+  "notas": [
+    "O Operacional agora se chama DIEsh (a identidade da Mega Matte continua a mesma)",
+    "Atualização sem reinstalar: o DIEsh procura versões novas sozinho, baixa, confere e instala; também aceita um arquivo de atualização",
+    "Se uma versão nova não abrir, o DIEsh volta sozinho para a anterior",
+    "Configuração do sistema com botão para voltar ao DIEsh",
+    "No topo, embaixo do nome: quando os dados do Degust foram atualizados",
+    "Cada aba mostra no subtítulo para que ela serve e o que ela faz",
+    "As versões trazem só o programa: dados, senhas e logins ficam neste computador"
+  ],
+  "arquivo": "diesh-v32.0.tar.gz",
+  "sha256": "36b8adbaa0d4784827c299988570296f3243acadee0be983d906c6bba06a2514",
+  "tamanho": 4947785,
+  "instalador": "Instalar-DIEsh-v32.0.exe",
+  "instaladorSha256": "5aeaa0cdf504b77bfe4e01c9ae4aa392f7de6aad902cd4550ea762fd84e85915"
+}
