@@ -1,0 +1,15 @@
+{
+  "app": "DIEsh",
+  "versao": "32.1",
+  "shellMin": "32.0.0",
+  "data": "2026-12-16T13:14:13.980Z",
+  "commit": "10cf6c9",
+  "notas": [
+    "Campanhas com data de lançamento oficial: o período mostra o lançamento e avisa desde quando houve vendas de pré-lançamento (que continuam somadas)",
+    "Megacopões Rafa e Luiz: lançamento em 24/11, com o pré-lançamento desde 17/11 incluído nos números",
+    "O Chat IA também sabe a data de lançamento das campanhas"
+  ],
+  "arquivo": "diesh-v32.1.tar.gz",
+  "sha256": "92b15fbb01d5adbaddc53da9ea043cc2e91ce974ff8dc10321f1a58e8621a1c8",
+  "tamanho": 4947355
+}
