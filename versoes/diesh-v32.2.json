@@ -1,0 +1,13 @@
+{
+  "app": "DIEsh",
+  "versao": "32.2",
+  "shellMin": "32.0.0",
+  "data": "2026-12-17T15:10:36.439Z",
+  "commit": "10cf6c9",
+  "notas": [
+    "Corrige o DIEsh instalado num computador sem o Organizador do PDV (como o da Marina): o servidor caía ao ligar (código 1) e agora liga normalmente"
+  ],
+  "arquivo": "diesh-v32.2.tar.gz",
+  "sha256": "00acfb22b99740e0bfcc638112005667825e456165276b7e7659a20deb924706",
+  "tamanho": 4948158
+}
