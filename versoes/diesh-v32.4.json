@@ -1,0 +1,15 @@
+{
+  "app": "DIEsh",
+  "versao": "32.4",
+  "shellMin": "32.0.0",
+  "data": "2026-12-17T16:07:05.287Z",
+  "commit": "066c924",
+  "notas": [
+    "Arquivo com todos os dados: em Configurações › Sistema e segurança, \"Gerar arquivo com todos os dados\" cria um arquivo para levar a outro computador, e \"Importar arquivo de dados\" deixa o outro computador igual (vendas e histórico do Degust, extras, campanhas, fichas, horários e Reajuste; sem login, senhas nem chaves)",
+    "Setup da primeira vez: ao abrir num computador novo, o DIEsh pede o login e a senha, o acesso ao Degust (com teste), a chave do Chat IA (opcional) e de onde vêm os dados (arquivo ou Degust)",
+    "A janela Atualizações também aceita o arquivo de dados completo"
+  ],
+  "arquivo": "diesh-v32.4.tar.gz",
+  "sha256": "b6638c4e0cb68118fb3caccdad0494409feaaa9d6dc9590bc6d9103bba36aed6",
+  "tamanho": 4955168
+}
