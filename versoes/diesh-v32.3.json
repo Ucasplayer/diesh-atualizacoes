@@ -1,0 +1,16 @@
+{
+  "app": "DIEsh",
+  "versao": "32.3",
+  "shellMin": "32.0.0",
+  "data": "2026-12-17T15:40:30.607Z",
+  "commit": "175f07c",
+  "notas": [
+    "O Organizador do PDV saiu: o DIEsh não liga mais o PDV nem tem o botão dele",
+    "Ao abrir, o DIEsh desliga o servidor antigo (INICIAR.bat, atalho do Windows) e o Mega Matte Operacional, que seguravam a porta 8081 e faziam o DIEsh não ligar (código 1)",
+    "Se o servidor ainda não ligar, a tela de erro mostra o motivo (as últimas linhas do registro) e qual programa está usando a porta",
+    "Computador novo, sem o pacote de dados: as vendas do Degust já começam a baixar depois do login (as campanhas entram quando o pacote chegar)"
+  ],
+  "arquivo": "diesh-v32.3.tar.gz",
+  "sha256": "d46d41f1d252f613222a1d24d750df6b40671b6fbd602e9e00cd53b7fdc98081",
+  "tamanho": 4942414
+}
