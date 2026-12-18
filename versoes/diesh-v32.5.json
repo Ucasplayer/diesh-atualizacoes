@@ -1,0 +1,16 @@
+{
+  "app": "DIEsh",
+  "versao": "32.5",
+  "shellMin": "32.0.0",
+  "data": "2026-12-18T14:25:45.479Z",
+  "commit": "0c6eeb9",
+  "notas": [
+    "Lojas fechadas (OFF ou inativas no cadastro do Degust) não aparecem mais como ativas: ficam num grupo \"Fechadas (OFF)\" no filtro de loja, com a marca \"loja fechada\" nas tabelas, e saem dos dias sem venda, do aviso \"sem nenhuma venda no período\", da lista de lojas sem horário, das lojas abertas por hora e do comitê nas Campanhas por loja. As vendas delas continuam nos totais dos dias em que venderam.",
+    "Filtro novo \"Lojas\" em todas as abas de vendas: ativas e fechadas (padrão), só ativas ou só fechadas (OFF), para analisar períodos longos sem as lojas que já fecharam.",
+    "Chat IA: \"lojas ativas\" agora é a situação ativa no cadastro do Degust (antes contava as lojas com venda em todos os meses já lidos); a consulta de lojas separa ativas, ativas sem venda e fechadas, e as consultas aceitam só ativas ou só fechadas. Lojas fechadas não entram mais como \"sem venda\".",
+    "Cadastros internos do Degust com situação TESTE (como compras e pedidos) ficam fora das contas de lojas, como as lojas de teste e treinamento."
+  ],
+  "arquivo": "diesh-v32.5.tar.gz",
+  "sha256": "6d7628f7b9cb251902b0fa9ec41c25eaaad5241ad94a47b458c6471f4c22a6cf",
+  "tamanho": 4956567
+}
