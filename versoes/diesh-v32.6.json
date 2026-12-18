@@ -1,0 +1,14 @@
+{
+  "app": "DIEsh",
+  "versao": "32.6",
+  "shellMin": "32.0.0",
+  "data": "2026-12-18T14:54:56.254Z",
+  "commit": "764a493",
+  "notas": [
+    "CMV no Dashboard: card novo com CMV = compras ÷ faturamento (como no Power BI), as compras do período e a variação em pontos contra o período de comparação. Segue os filtros de loja, região, localidade, tipo e lojas ativas/fechadas.",
+    "A atualização diária passa a baixar do Degust as compras de cada loja (pedidos de compra e notas fiscais de entrada), começando pelo mês atual e o anterior; os meses antigos vão sendo baixados aos poucos, a cada atualização."
+  ],
+  "arquivo": "diesh-v32.6.tar.gz",
+  "sha256": "8f06c5b39d5b906e5e07acb6cc069c860e22f048b0548100f24707fdb6542df7",
+  "tamanho": 4958646
+}
