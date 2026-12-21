@@ -1,0 +1,14 @@
+{
+  "app": "DIEsh",
+  "versao": "32.7",
+  "shellMin": "32.0.0",
+  "data": "2026-12-21T19:00:00.462Z",
+  "commit": "adc85b6",
+  "notas": [
+    "Aba nova SSS (em Análises): SSS (mesmas lojas) e ASS (todas as lojas) contra o mesmo período do ano anterior (ou de dois anos antes), com lojas comparáveis, imaturas, novas, fechadas e interrompidas; quanto cada grupo somou ou tirou do faturamento; SSS e ASS por mês; quebra por região, localidade, franquia × própria e comitê; o SSS separado em cupons, ticket médio e itens; o SSS real (descontando o IPCA); as lojas que mais puxaram o SSS para cima e para baixo; e a situação de cada loja. Loja que reabriu com código novo no mesmo endereço conta como um ponto só.",
+    "Aba nova Análise de reajuste (em Análises): separa a variação do faturamento contra o ano anterior em efeito preço, volume e mix, como no BI (taxa de reajuste, faturamento sem reajuste, variação em volume), com a taxa de reajuste e o volume por mês, comparação com o IPCA, reajuste por grupo, por produto e por loja, preço da base da rede (como no BI) ou de cada loja, opção de usar só as lojas comparáveis e como cada produto reagiu ao preço (elasticidade)."
+  ],
+  "arquivo": "diesh-v32.7.tar.gz",
+  "sha256": "49fb0cc81bd6022e471038edd2f182c65833ea145eef20e72a3cf1130b96a62a",
+  "tamanho": 5058250
+}
