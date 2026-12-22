@@ -1,0 +1,14 @@
+{
+  "app": "DIEsh",
+  "versao": "32.8",
+  "shellMin": "32.0.0",
+  "data": "2026-12-22T12:49:39.133Z",
+  "commit": "cbc3b87",
+  "notas": [
+    "Aba nova Engenharia de cardápio (em Preços): cada produto pela popularidade dentro do seu grupo e pela margem por unidade (preço médio praticado − CAP), em estrelas, cavalos de batalha, quebra-cabeças e cães, com matriz, tabela e o que fazer em cada caso; cardápio da loja ou do delivery (itens DEL), mínimo vendido e filtros de loja, região e canal.",
+    "Aba nova Alertas (em Análises): lojas fora do normal no último dia com venda (ou nos 6 anteriores) — sem venda num dia em que abrem, muito abaixo, abaixo ou acima do esperado para aquele dia da semana, descontando o movimento das lojas do mesmo tipo de local —, dias seguidos abaixo, a faixa dos últimos 7 dias e os produtos fortes que pararam de vender. O Dashboard avisa quando o último dia tem loja sem venda ou muito abaixo do normal."
+  ],
+  "arquivo": "diesh-v32.8.tar.gz",
+  "sha256": "1db48261aefd5479ff97ecec7d1d20ab7251d4a86fd875cb5e54f93a651d9649",
+  "tamanho": 5128378
+}
