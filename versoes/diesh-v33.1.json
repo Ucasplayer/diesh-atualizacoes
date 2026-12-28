@@ -1,0 +1,28 @@
+{
+  "app": "DIEsh",
+  "versao": "33.1",
+  "shellMin": "32.0.0",
+  "data": "2026-12-28T16:08:17.316Z",
+  "commit": "c257b6e",
+  "notas": [
+    "Revisão geral: três testadores passaram por todas as abas e os erros encontrados foram corrigidos",
+    "Tabelas de preço: se a conexão com o Degust cair no meio, o que já mudou fica no histórico (dá para desfazer) e um botão envia só o que faltou",
+    "Contexto: a previsão de feriado e véspera usa o que a rede vendeu neles nos anos anteriores, contando as lojas que não abrem, e o Natal não entra mais no \"normal\"",
+    "Vendas: dias em que uma loja sincronizou atrasada e ficou de fora são achados e buscados de novo sozinhos",
+    "Descontos: semana buscada antes de terminar é buscada de novo, e \"Ontem\" não soma mais o dia de hoje",
+    "Se uma parte dos dados não carregar, a tela avisa em vez de mostrar números menores; com a sessão vencida, volta para o login",
+    "Análise de reajuste: loja que reabriu com código novo agora compara com o código antigo",
+    "Reajuste 2027: arquivo vazio não apaga mais a importação anterior, \"95.000\" é lido como 95 mil, preço decidido também gera alerta e os parâmetros são conferidos ao salvar",
+    "Chat IA: média por dia com filtro de loja conta só os dias em que a loja vendeu",
+    "Alertas e Hoje: com filtro, a loja é comparada com o movimento da rede inteira, e feriado não conta como dia parado",
+    "Funcionamento: loja que não vendeu nenhum dia do período agora aparece nos dias sem venda",
+    "Turnos, Semana, Campanhas, SSS e Dashboard: percentuais, datas e textos corrigidos",
+    "Promoções: mostra que loja está sem algum produto da promoção; o Degust não informa o preço delas, então as colunas de R$ 0,00 saíram",
+    "Combos: o combo salvo não troca mais de produto quando o cadastro muda, e avisa quando um item não tem preço na tabela",
+    "Cardápio: brindes de R$ 0,01 saíram da matriz",
+    "Lojas de teste do Degust não entram mais nas somas de produtos"
+  ],
+  "arquivo": "diesh-v33.1.tar.gz",
+  "sha256": "2c148ecfe40c6739565189200ee8b6d1f5f574e5df5865c3bd71ded04a7a8e7b",
+  "tamanho": 5205095
+}
