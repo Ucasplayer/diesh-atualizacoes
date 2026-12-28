@@ -1,0 +1,17 @@
+{
+  "app": "DIEsh",
+  "versao": "33.2",
+  "shellMin": "32.0.0",
+  "data": "2026-12-28T18:59:29.711Z",
+  "commit": "caef13d",
+  "notas": [
+    "Configurações: nova seção \"Resultado mensal\", que exporta o relatório do mês contra o ano anterior em Excel, igual à planilha modelo (abas, fórmulas e gráficos), com os dados do DIEsh",
+    "Resultado mensal: a planilha modelo é enviada uma vez e fica só no computador; a exportação avisa quando faltam os extras do delivery ou quando há loja ou produto fora do cadastro",
+    "Análise de reajuste: os extras do delivery agora entram no faturamento, na taxa de reajuste e na variação total, com uma linha própria na conta",
+    "SSS: o cartão de faturamento mostra o valor dos extras do delivery que ficam fora da comparação",
+    "Arquivo de dados: leva também a planilha modelo do Resultado mensal"
+  ],
+  "arquivo": "diesh-v33.2.tar.gz",
+  "sha256": "616a8fd21ed4cd773f509e442c4b1abbb9c5b45dc32b88e11fd3c18b003b2078",
+  "tamanho": 5262266
+}
