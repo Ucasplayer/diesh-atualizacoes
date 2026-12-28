@@ -1,0 +1,17 @@
+{
+  "app": "DIEsh",
+  "versao": "32.9",
+  "shellMin": "32.0.0",
+  "data": "2026-12-28T13:21:04.443Z",
+  "commit": "09bc7ad",
+  "notas": [
+    "Aba nova Hoje (em Análises): as vendas do dia em andamento, buscadas no Degust a cada 10 minutos com a tela aberta (30 minutos sem ninguém olhando) e com o botão Atualizar agora. Mostra faturamento, cupons, ticket médio, projeção do dia, vendas por hora, lojas, produtos e campanhas, comparando com o mesmo dia da semana passada, com a média das 4 últimas semanas ou com o ano passado, sempre até a mesma hora.",
+    "Lojas que precisam de atenção agora: nenhuma venda chegou hoje, sem venda nova há mais de 1h30 ou muito abaixo do normal. Loja de que não chegou nada não entra na comparação, para não parecer queda, e loja parada há mais de 7 dias fica separada. Se faltarem muitas lojas, a tela avisa que o dia está incompleto no Degust.",
+    "O Dashboard ganhou uma faixa com o resumo de hoje, e o Chat IA responde perguntas sobre as vendas de hoje.",
+    "O dia em andamento fica separado: Dashboard, SSS, CMV, Alertas e as outras abas continuam só com dias fechados.",
+    "Menu mais curto, em grupos que abrem e fecham: Dia a dia (sempre aberto), Vendas, Resultado e Preços. As abas parecidas ficaram juntas, com botões no alto da página para trocar: Horários (Turnos, Semana e Funcionamento), Promos e descontos (Promoções e Descontos) e Reajuste (Análise de reajuste e Reajuste 2027). Nenhuma aba saiu e os endereços são os mesmos."
+  ],
+  "arquivo": "diesh-v32.9.tar.gz",
+  "sha256": "200ac0b33bc8df2f6cc2200912283928e336c03271fcf9639f65d6fe95c7afe7",
+  "tamanho": 5178189
+}
