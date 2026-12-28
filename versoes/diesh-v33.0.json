@@ -1,0 +1,25 @@
+{
+  "app": "DIEsh",
+  "versao": "33.0",
+  "shellMin": "32.0.0",
+  "data": "2026-12-28T14:55:34.255Z",
+  "commit": "ffd3216",
+  "notas": [
+    "Filtros em uma linha só, em todas as abas: período e filtros mais usados à vista, os outros no botão Filtros, e o que estiver ligado aparece como etiqueta com × para tirar",
+    "Calendário novo, menor e de um mês: atalhos ao lado, mês e ano por lista, e os campos De e Até mostram qual data o próximo clique preenche; data errada agora avisa em vez de ser ignorada",
+    "Dashboard mais limpo: as explicações foram para o (i) ao lado de cada título, e a página ficou quase pela metade da altura",
+    "Vendas de hoje em destaque no canto superior direito do Dashboard",
+    "Cartões do topo com linha de tendência do período",
+    "A evolução do faturamento virou a opção Tabela dentro do cartão do gráfico",
+    "Lojas no período: coluna de CMV (em vermelho acima de 32%), busca pelo nome e botão \"Só em queda\"",
+    "Balcão e delivery em uma barra só, e Onde vende com os números alinhados",
+    "Corrigido: comparações com \"Mês −1\", \"Semana −1\" e \"Dia −1\" na tabela de evolução, que não batiam com o cartão",
+    "Corrigido: média por dia contava dias em que a loja não vendeu",
+    "Corrigido: períodos de mais de um ano que se comparavam com eles mesmos, e \"Este mês\" e \"Mês passado\" no dia 1º",
+    "Corrigido: com \"Sem feriados\", os totais agora comparam pela média por dia",
+    "Corrigido: a página que voltava sozinha ao topo ao rolar em telas menores"
+  ],
+  "arquivo": "diesh-v33.0.tar.gz",
+  "sha256": "9354c4f574bd9f953859c63e772b14ae860f96cab0612bb7f57047d036dcb23d",
+  "tamanho": 5203714
+}
